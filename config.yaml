@@ -1,0 +1,14 @@
+project:
+  name: "Projet 3 - Web Mining"
+  version: "0.1.0"
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+paths:
+  notebooks: "notebooks"
+  dashboard: "dashboard"
+  src: "src"
+  models: "models"
+  outputs: "outputs"

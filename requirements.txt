@@ -1,0 +1,13 @@
+pandas
+scikit-learn
+transformers
+sentence-transformers
+bertopic
+plotly
+streamlit
+shap
+spacy
+jupyter
+pyyaml
+matplotlib
+seaborn
